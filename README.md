@@ -82,6 +82,10 @@ FAO crop yield data, via [Our World in Data](https://ourworldindata.org/crop-yie
 
 ## Author
 
-**Abdullah Al Jubair**
+**Abdullah Al Jubair**<br>
 M.S. in Plant Pathology, Sher-e-Bangla Agricultural University, Bangladesh
-[ORCID](https://orcid.org/0009-0001-8443-2104) · [Google Scholar](https://scholar.google.com/citations?user=CRaH0-kAAAAJ)
+
+- 🔗 LinkedIn: [kbd-asik-abdullah-sau](https://www.linkedin.com/in/kbd-asik-abdullah-sau/)
+- 🎓 Google Scholar: [profile](https://scholar.google.com/citations?user=CRaH0-kAAAAJ)
+- 🆔 ORCID: [0009-0001-8443-2104](https://orcid.org/0009-0001-8443-2104)
+- 💻 GitHub: [asikabdullah](https://github.com/asikabdullah)
